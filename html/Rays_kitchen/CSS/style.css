@@ -1,32 +1,95 @@
 body {
-    align-items: center;
+    margin: 0;
+    padding: o;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+/* Task 1: Fixed Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100;
+    background: black;
+    color: white;
+    padding: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    z-index: 1000;
+}
+
+/* Task 2: Product Cards */
+.cards {
+    margin-top: 80px;
     text-align: center;
-    background: darkgray;
 }
 
-.box {
-    width: 200px;
-    height: 100px;
-    background-color: lightgreen;
-    padding: 100px;
-    margin: 200px;
-    border: 10px solid red;
+.card {
+    display: inline-block;
+    width: 250px;
+    padding: 15px;
+    margin: 10px;
+    border: 1px solid #ccc;
+    background: white;
+    position: relative;
+    box-sizing: border-box;
+    vertical-align: top;
 }
 
-.box2 {
-    width: 200px;
-    height: 100px;
-    background-color: lightgreen;
-    padding: 100px;
-    margin: 200px;
-    border: 10px solid red;
+.card img {
+    width: 100;
+    height: 180;
+    object-fit: cover;
 }
 
-.box3 {
-    width: 200px;
-    height: 100px;
-    background-color: lightgreen;
-    padding: 100px;
-    margin: 200px;
-    border: 10px solid red;
+.card h3 {
+    font-size: 20px;
+}
+
+.card p {
+    font-size: 18px;
+    color: green;
+    font-weight: bold;
+}
+
+/* Add to Cart Button */
+.card button {
+    background: black;
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+/* Task 3: Discount Badge */
+.badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: red;
+    color: white;
+    padding: 5px 10px;
+}
+
+/* Task 4: Floating WhatsApp Button */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: green;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    z-index: 1001;
+}
+
+/* Hover Effects */
+.card button:hover {
+    background: green;
+}
+
+.whatsapp:hover {
+    background: darkgreen;
 }
