@@ -1,0 +1,32 @@
+body {
+    align-items: center;
+    text-align: center;
+    background: darkgray;
+}
+
+.box {
+    width: 200px;
+    height: 100px;
+    background-color: lightgreen;
+    padding: 100px;
+    margin: 200px;
+    border: 10px solid red;
+}
+
+.box2 {
+    width: 200px;
+    height: 100px;
+    background-color: lightgreen;
+    padding: 100px;
+    margin: 200px;
+    border: 10px solid red;
+}
+
+.box3 {
+    width: 200px;
+    height: 100px;
+    background-color: lightgreen;
+    padding: 100px;
+    margin: 200px;
+    border: 10px solid red;
+}
